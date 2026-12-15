@@ -46,6 +46,20 @@ export const FEATURED_PROJECT = {
   techStack: ["Fullstack Web", "Realtime Sync", "Rule Engine", "Auto-Document"],
 };
 
+export const SARI_DHARMA_PROJECT = {
+  index: "02",
+  name: "Sari Dharma Katalog",
+  category: "UMKM COMMERCE & SMART STOCK ML",
+  tagline: "Katalog Digital, Lacak Pesanan WA & Pengingat Stok Hari Raya",
+  problem:
+    "Pesanan WhatsApp menumpuk tanpa kode lacak & nota resmi, sementara stok barang sering habis mendadak saat hari raya Bali (Purnama, Tilem, Galungan).",
+  solution:
+    "Membangun katalog web Laravel terintegrasi WhatsApp dengan kode pesanan unik, nota digital pop-up, info Rahinan terdekat, serta microservice Python FastAPI untuk rekomendasi produk & prediksi stok.",
+  impact:
+    "Pembeli bisa melacak pesanan secara mandiri, admin punya pengingat belanja stok sebelum hari raya dengan bahasa non-teknis, dan alur transaksi tercatat rapi.",
+  techStack: ["Laravel 13", "Python FastAPI", "Hybrid ML", "Tailwind CSS"],
+};
+
 export const CAPABILITIES: CapabilityItem[] = [
   {
     index: "01",

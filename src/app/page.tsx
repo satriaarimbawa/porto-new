@@ -1,6 +1,7 @@
 import HeroBrowserPreview from "@/components/HeroBrowserPreview";
 import Navbar from "@/components/Navbar";
 import ProjectEstimator from "@/components/ProjectEstimator";
+import SariDharmaPlayground from "@/components/SariDharmaPlayground";
 import ScrollReveal from "@/components/ScrollReveal";
 import SedetikPlayground from "@/components/SedetikPlayground";
 import { CAPABILITIES, EXPERIENCES, PROFILE } from "@/data/portfolio";
@@ -91,6 +92,11 @@ export default function Home() {
                 <SedetikPlayground />
               </ScrollReveal>
 
+              {/* Interactive Case Study 02: Sari Dharma Katalog */}
+              <ScrollReveal delay={140}>
+                <SariDharmaPlayground />
+              </ScrollReveal>
+
               {/* Secondary Dark Watermark Card: GitHub Archive */}
               <ScrollReveal delay={180}>
                 <a
@@ -103,11 +109,11 @@ export default function Home() {
                   aria-hidden="true"
                   className="pointer-events-none absolute right-8 -bottom-6 select-none font-mono text-[8rem] font-black leading-none text-white/[0.04]"
                 >
-                  02
+                  03
                 </span>
                 <div className="relative z-10 max-w-xl">
                   <span className="inline-block rounded-full border border-white/15 px-3 py-1 font-mono text-[11px] text-white/75">
-                    02 · REPOSITORI & EKSPERIMEN
+                    03 · REPOSITORI & EKSPERIMEN
                   </span>
                   <h3 className="mt-3 text-2xl font-bold tracking-tight">
                     Lihat Kode & Eksperimen Lain di GitHub
